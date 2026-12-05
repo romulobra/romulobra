@@ -5,9 +5,11 @@ Former Head of Product at Capital One & AppFolio · FinTech & Vertical SaaS
 
 Your company grew. The way it builds product didn't. And now AI rewrites the rules every few weeks. If that's your moment, let's talk.
 
+
 ## 🚀 What I'm working on
 
 [Mayday Labs](https://www.linkedin.com/company/mayday-labs) ([@mayday-labs](https://github.com/mayday-labs)) is a focused practice that puts 20+ years of building and leading product in service of founders, product leaders and their teams at high-growth companies, at the moment growth outgrows the way they build. Today, that means rewriting it with AI, hands-on, from strategy and discovery to product specs, design and code in production.
+
 
 ## 💻 Background in product and tech
 

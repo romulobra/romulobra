@@ -1,7 +1,7 @@
 # Hi, I'm Romulo 👋
 
 **Product Leader · Founder of Mayday Labs**  
-Former Head of Product at Capital One & AppFolio · **FinTech & Vertical SaaS**
+Former Head of Product at Capital One & AppFolio · FinTech & Vertical SaaS
 
 Your company grew. The way it builds product didn't. And now AI rewrites the rules every few weeks. If that's your moment, let's talk.
 
